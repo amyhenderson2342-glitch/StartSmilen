@@ -1,7 +1,7 @@
 import { browser } from '@wdio/globals'
 
 export default class SmilenHome {
-    open (path) {
+    goTo (path) {
         return browser.url(`https://startsmilen.com/${path}`)
     }
 }

@@ -1,4 +1,4 @@
 .wdio/session/
 node_modules/
 .agents*
-.screenshots
+.screenshots/

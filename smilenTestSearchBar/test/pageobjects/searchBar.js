@@ -1,7 +1,7 @@
 import { $ } from '@wdio/globals'
 import SmilenHome from './base.js';
 
-class HomeSearch extends SmilenHome {
+class SearchBar extends SmilenHome {
     
     get magnifyingGlass () {
         return $$('[aria-label="Search"]')[0];
@@ -35,7 +35,7 @@ class HomeSearch extends SmilenHome {
     }
 
     get limitUpper () {
-        return ('abcdefghijklmnopqrstuvwxyz1234567890abcdefghijklmnopqrstuvwxyz1234567890abcdefghijklmnopqrstuvwxyz1234567890abcdefghijklmnopqrstuvwxyz1234567890');
+        return ('abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+abcdefghijklmnopqrstuvwxyz1234567890!@#$%^&*()-+');
     }
 
     get limitLower () {
@@ -50,8 +50,6 @@ class HomeSearch extends SmilenHome {
         return $('[role="status"]')
     }
 
-    
-
     async searchOptions(nonsense) {
         await this.magnifyingGlass.click();
         await expect (this.searchBar).toExist();
@@ -59,8 +57,8 @@ class HomeSearch extends SmilenHome {
     }
 
     
-    open () {
-        return super.open ('');
+    goTo () {
+        return super.goTo ('');
     }
 }
-export default new HomeSearch();
+export default new SearchBar();
