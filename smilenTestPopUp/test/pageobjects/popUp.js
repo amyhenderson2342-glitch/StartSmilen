@@ -1,11 +1,11 @@
 import { $ } from '@wdio/globals'
-import Page from './basePage.js';
+import Base from './base.js';
 
 
-class LoginPopUp extends Page {
+class LoginPopUp extends Base {
     
     get openPopUp () {
-        return $$('[href="/pages/early-access"]')[0];
+        return $('a.sgk-cta-btn');
     }
 
     get inputName () {
@@ -39,8 +39,8 @@ class LoginPopUp extends Page {
         await this.btnSubmit.click();
     }
 
-    open () {
-        return super.open('popUp');
+    goTo () {
+        return super.goTo('popUp');
     }
 }
 

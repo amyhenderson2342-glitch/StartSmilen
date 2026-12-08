@@ -1,9 +1,9 @@
 import { browser } from '@wdio/globals'
 
 
-export default class Page {
+export default class Base {
     
-    open (path) {
+    goTo (path) {
         return browser.url(`https://www.startsmilen.com`)
     }
 }
